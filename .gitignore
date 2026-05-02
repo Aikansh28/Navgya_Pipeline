@@ -1,6 +1,10 @@
 .env
 __pycache__/
 *.__pyc
-output/
-processing/
-inbox/
+output/*
+processing/*
+inbox/*
+!output/.gitkeep
+!inbox/.gitkeep
+!processing/.gitkeep
+venv/
