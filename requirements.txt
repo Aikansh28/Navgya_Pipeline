@@ -1,0 +1,4 @@
+Pillow
+google-generativeai
+numpy
+python-dotenv
