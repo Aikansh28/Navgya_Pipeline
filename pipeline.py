@@ -8,6 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 import google.generativeai as genai
 import numpy as np
+from dotenv import load_dotenv
+load_dotenv()
 
 # Define core directories
 BASE_DIR = Path(__file__).parent.absolute()
@@ -18,7 +20,8 @@ OUTPUT_DIR = BASE_DIR / "output"
 ASSETS_DIR = BASE_DIR / "assets"
 
 # --- Gemini API Configuration ---
-GEMINI_API_KEY = "AIzaSyDhra4Mk9fH-b6C_2lwochNqQ6syQ0jChs"  # Replace with your actual Gemini API key
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+ # Replace with your actual Gemini API key
 
 # --- Brand Configuration ---
 LOGO_PATH = Path(r"C:\Users\Aikansh\Desktop\Navgya_logo_Removed_BG.png")
