@@ -24,7 +24,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
  # Replace with your actual Gemini API key
 
 # --- Brand Configuration ---
-LOGO_PATH = Path(r"C:\Users\Aikansh\Desktop\Navgya_logo_Removed_BG.png")
+LOGO_PATH =  BASE_DIR / "assets" / "Navgya_logo_Removed_BG.png"
 BRAND_BG_COLOR = (245, 235, 220)   # Warm cream background
 BRAND_TEXT_COLOR = (74, 42, 18)    # Deep brown for tagline
 BRAND_TAGLINE = "@navgyaofficial"

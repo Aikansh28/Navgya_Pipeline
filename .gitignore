@@ -8,3 +8,5 @@ inbox/*
 !inbox/.gitkeep
 !processing/.gitkeep
 venv/
+assets/*
+!assets/.gitkeep
